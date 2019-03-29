@@ -1,4 +1,3 @@
-# Program MarcMan
 Program MarcMan byl vznikl v roce 2003 a vyvíjen do roku 2006, v roce 2012 pak došlo k vydání volné verze a v roce 2019 převzala na základě dohody s autorem zdrojové kódy programu Moravská zemská knihovna za účelem jejich publikování pod svobodnou licencí. Tato wiki obsahuje především relevantní dobové informace týkající se MarcManu. 
 
 MarcMan je určen k operacím se záznamy vytvořenými v markovských formátech, případně ve formátech podobného druhu. Primárně se využívá ke konverzím mezi formáty UNIMARC a MARC21 a ke kontrole záznamů. 
