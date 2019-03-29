@@ -5,4 +5,6 @@ MarcMan je určen k operacím se záznamy vytvořenými v markovských formátec
 
 MarcMan používá jako základ stroj operující se záznamy. Tento stroj je možné naplnit pravidly zapsanými ve speciálním jazyce. V závislosti na použitých pravidlech pak naplněný MarcMan může vykonávat specifické funkce.
 
+MarcMan byl původně kompilován pro platformy Windows, Linux a Alpha, posledně jmenovaná platforma však byla opuštěna poté, co se přestala v knihovnách používat.
+
 Pro potřeby Národní knihovny ČR (NK ČR) a ve spolupráci s NK ČR byl MarcMan naplněn pravidly pro oboustrannou konverzi MARC21/UNIMARC. Konvertory MarcMan umožňují konverzi bibliografických údajů pro všechny typy dokumentů mezi formáty UNIMARC a MARC 21. Tato konverze vychází ze specifikace polí odpovídající standardům národní katalogizační politiky, rozsah záznamu odpovídá nejvyšší úrovni zpracování NK ČR. Metodika naplnění produktů MarcMan těmito pravidly (přesněji pravidly MARC21/UNIMARC specifikovanými NK ČR k 30.4.2004) je vlastnictvím NK a je bezplatně k dispozici všem českým knihovnám.
